@@ -8,11 +8,9 @@ DEPENDS = " \
     "
 
 PV = "1.0+git${SRCPV}"
-SRCREV = "043d5f4b4f95d9f2a4f8182850ed0e6f2b076b15"
+SRCREV = "d18aeac8a3e5fcaaba1bd0cb15eb25dffb1dfc00"
 
 SRC_URI = "git://github.com/openbmc/libcper.git;protocol=https;branch=main"
-
-S = "${WORKDIR}/git"
 
 inherit pkgconfig meson ptest
 
