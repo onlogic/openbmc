@@ -1,0 +1,3 @@
+[submodule "meta-st-stm32mp"]
+	path = meta-st-stm32mp
+	url = git@github.com:OnLogic-Engineering/meta-st-stm32mp
