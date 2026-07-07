@@ -14,7 +14,10 @@ BBLAYERS ?= " \
   ##OEROOT##/meta-openembedded/meta-filesystems \
   ##OEROOT##/meta-security \
   ##OEROOT##/meta-phosphor \
-  ##OEROOT##/meta-st \
+  ##OEROOT##/meta-arm/meta-arm-toolchain \
+  ##OEROOT##/meta-arm/meta-arm \
+  ##OEROOT##/meta-st-stm32mp \
+  ##OEROOT##/meta-st-obmc \
   ##OEROOT##/meta-st/meta-evb-stm32mp257f-ev1 \
   ##OEROOT##/meta-evb/meta-evb-st \
   ##OEROOT##/meta-evb/meta-evb-st/meta-evb-stm32mp257f-ev1 \
